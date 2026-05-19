@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculos Varios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    .caja-bordeada {
+        border: 1px solid #444; /* Borde oscuro como en la imagen */
+        padding: 3rem 2rem 2rem 2rem; /* Espaciado interno */
+        position: relative;
+        margin-top: 2rem; /* Espacio arriba para que quepa el título */
+        background-color: #fff;
+    }
+    .titulo-caja {
+        border: 1px solid #444;
+        background-color: #fff;
+        padding: 0.5rem 1.5rem;
+        position: absolute;
+        top: -1.2rem; /* Sube el título para superponerlo al borde */
+        left: 1rem; /* Lo mueve un poco a la derecha */
+        font-size: 1rem;
+        margin: 0;
+    }
+</style>
+<body class="bg-light p-4">
+
+<div class="container">
+    <div class="caja-bordeada">
+        <h5 class="titulo-caja">Cálculos varios</h5>
+
+        <div class="mb-4" style="max-width: 250px;">
+            <input type="text" class="form-control" id="num" placeholder="Ingrese un número">
+        </div>
+
+        <div class="mb-5" style="max-width: 250px;">
+            <select class="form-select" id="opcion">
+                <option value="0" selected>Es primo</option>
+                <option value="1">Es par</option>
+                <option value="2">Factorial</option>
+                <option value="3">Suma pares</option>
+                <option value="4">Suma impares</option>
+            </select>
+        </div>
+
+        <div class="mb-5">
+            <p class="mb-0 text-dark"><strong>Resultado: </strong><output class="mb-0 text-dark" id="res"></output></p>
+        </div>
+
+        <button type="button" onclick="verificar(opcion.value)" class="btn btn-light border-secondary cuadrado px-4 py-2 bg-gradient">Verificar</button>
+    </div>
+</div>
+
+<script src="/js/calculo.js"></script>
+</body>
+</html>
