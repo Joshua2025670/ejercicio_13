@@ -35,7 +35,7 @@
         </div>
 
         <div class="mb-5" style="max-width: 250px;">
-            <select class="form-select" id="opcion">
+            <select class="form-select" id="opcion" onchange="cambio()">
                 <option value="0" selected>Es primo</option>
                 <option value="1">Es par</option>
                 <option value="2">Factorial</option>
@@ -48,7 +48,7 @@
             <p class="mb-0 text-dark"><strong>Resultado: </strong><output class="mb-0 text-dark" id="res"></output></p>
         </div>
 
-        <button type="button" onclick="verificar(opcion.value)" class="btn btn-light border-secondary cuadrado px-4 py-2 bg-gradient">Verificar</button>
+        <button id="boton" type="button" onclick="verificar(opcion.value)" class="btn btn-light border-secondary cuadrado px-4 py-2 bg-gradient" >Verificar</button>
     </div>
 </div>
 
